@@ -3,4 +3,5 @@
   <Project Path="QuanLyThuVien.DAL/QuanLyThuVien.DAL.csproj" />
   <Project Path="QuanLyThuVien.DTO/QuanLyThuVien.DTO.csproj" />
   <Project Path="QuanLyThuVien.GUI/QuanLyThuVien.GUI.csproj" />
+  <Project Path="QuanLyThuVien.Tests/QuanLyThuVien.Tests.csproj" />
 </Solution>
